@@ -4,7 +4,7 @@
 It provides real-time stock data, technical indicators, and trading signals using financial analysis tools.
 
 ## ✨ Features
-
+```
 📈 Live stock price tracking (Yahoo Finance API)
 📊 Interactive candlestick charts (Plotly)
 📉 Technical indicators (SMA, EMA, RSI)
@@ -12,7 +12,7 @@ It provides real-time stock data, technical indicators, and trading signals usin
 ⚡ Real-time stock analysis dashboard
 🖥️ Streamlit UI for quick analytics
 🌐 Full-stack architecture (Backend + Frontend)
-
+```
 ## 🏗️ Project Architecture
 
 ```
@@ -53,7 +53,7 @@ stock-market-analyzer/
 ```
 
 ## ⚙️ Tech Stack
-
+```
 🟢 Python (Data Processing & Backend Logic)
 ⚡ FastAPI (REST API)
 📊 Streamlit (Dashboard UI)
@@ -62,37 +62,37 @@ stock-market-analyzer/
 🌐 Next.js (Frontend)
 📦 Pandas & NumPy (Data Handling)
 💹 yFinance (Stock Data API)
-
+```
 
 ## 📊 Dashboard Preview
-
+```
 📈 Candlestick chart with SMA & EMA
 📉 RSI indicator with overbought/oversold zones
 📢 Auto-generated trading signals
 💰 Real-time stock metrics (Price, High, Low, Volume)
-
+```
 ## 🧠 Trading Signals Logic
-
+```
 🟢 BUY → RSI < 30 (Oversold market)
 🔴 SELL → RSI > 70 (Overbought market)
 🟡 HOLD → Neutral market conditions
-
+```
 ## 📌 Example Use Cases
-
+```
 📊 Track stock performance
 📈 Analyze market trends
 🧠 Learn technical analysis
 💼 Build trading strategies
 🚀 Portfolio/project showcase
-
+```
 ## 🔥 Future Improvements
-
+```
 🤖 AI-based price prediction (LSTM / ML models)
 📰 News sentiment analysis
 ⚡ Real-time WebSocket updates
 📱 Mobile responsive UI
 ☁️ Cloud deployment (AWS / Vercel / Render)
-
+```
 ## 👨‍💻 Author
 
 Shresthaa Maiti
